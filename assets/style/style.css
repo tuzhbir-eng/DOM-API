@@ -1,0 +1,150 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  --user-photo-size: 110px;
+  background-color: #e4ebe6;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  text-align: left;
+  font-family: Bookman, URW Bookman L, serif;
+}
+
+.back {
+  width: 100%;
+  height: 150px;
+  object-position: 40% 60%;
+}
+
+.userCard {
+  display: inline-block;
+  max-width: 600px;
+  min-height: 250px;
+  max-height: 1000px;
+  height: 100%;
+  border: solid 2px rgb(30, 114, 75);
+  position: relative;
+  border-radius: 3%;
+  background-color: #eef2f0;
+  overflow: hidden;
+}
+
+.navMenu {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  position: absolute;
+  right: 4em;
+  top: 9.5em;
+  gap: 1em;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.navBtn {
+  background-color: rgba(20, 30, 28, 0.6);
+  padding: 4px;
+  border-radius: 8%;
+  text-decoration: none;
+  color: #ffffff;
+}
+
+.navBtn:hover {
+  background-color: rgba(20, 30, 28, 0.85);
+}
+
+.content {
+  width: 50%;
+  height: 100%;
+  text-align: justify;
+  padding: 12px;
+  padding-top: 50px;
+}
+
+.username {
+  font-size: 20px;
+}
+
+.name {
+  font-size: 32px;
+}
+
+.main {
+  padding: 3px;
+}
+
+.userImg {
+  position: absolute;
+  top: 80px;
+  left: 40px;
+  width: var(--user-photo-size);
+  height: var(--user-photo-size);
+  object-fit: cover;
+  border-radius: 50%;
+  align-items: flex-end;
+  border: white solid 2px;
+}
+
+.activeDot {
+  width: 20px;
+  height: 20px;
+  background-color: #2ecc71;
+  border-radius: 50%;
+  display: inline-block;
+  position: absolute;
+  left: 125px;
+  top: 165px;
+}
+
+.btns {
+  padding: 15px;
+  display: flex;
+  justify-content: flex-end;
+  flex-direction: column;
+  gap: 10px;
+  width: 153px;
+  position: relative;
+  left: 280px;
+  bottom: 150px;
+}
+
+.btn {
+  background-color: #ffffff;
+  border: 1.5px solid rgb(30, 114, 75);
+  color: rgb(30, 114, 75);
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition:
+    background-color 0.2s,
+    color 0.2s;
+}
+.btn:hover {
+  background-color: rgb(30, 114, 75);
+  color: #ffffff;
+}
+
+.contacts {
+  position: relative;
+  top: -180px;
+}
+
+.contactInfo {
+padding-top: 30px;
+visibility: hidden;
+}
+.followBtns {
+  display: flex;
+  gap: 20px;
+  padding-top: 20px;
+  padding-left: 10px;
+}
+
+#like.liked {
+  color: red;
+}

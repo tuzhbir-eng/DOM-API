@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./assets/style/reset.css" />
+    <link rel="stylesheet" href="./assets/style/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <title>DOM API</title>
+    <script defer src="./assets/js/index.js"></script>
+  </head>
+  <body>
+    <div class="userCard">
+      <img class="back" src="./assets/images/back.avif" alt="forest" />
+      <img class="userImg" src="./assets/images/images.jpeg" alt="user" />
+      <nav class="navMenu">
+        <a class="navBtn" href="#profile">Profile</a>
+        <a class="navBtn" href="#publications">Publications</a>
+        <a class="navBtn" href="#Projects">Projects</a>
+      </nav>
+      <div class="activeDot"></div>
+
+      <div class="content">
+        <h1 class="name">Freya Ashworth</h1>
+        <p class="main username">@freeeya</p>
+        <p class="main" title="age: 21">18.07.2005</p>
+
+        <p class="main">Frontend developer</p>
+        <p class="main">
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Officia quia eum ut
+          exercitationem
+        </p>
+
+        <div class="followBtns">
+          <button class="btn flwbtn" id="like">Like <i class="fa-solid fa-heart"></i></button>
+          <button class="btn flwbtn" id="sub">Subscribe</button>
+        </div>
+      </div>
+
+      <div class="btns">
+        <div class="contactInfo" id="contactInfo">
+          <p class="main">newmail@gmail.com</p>
+          <p class="main" id="num">+38097*******</p>
+        </div>
+        <button class="btn contacts" id="visibility">Show contancts</button>
+      </div>
+    </div>
+  </body>
+</html>
