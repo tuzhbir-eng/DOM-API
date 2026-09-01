@@ -1,9 +1,18 @@
 const likeBtn = document.getElementById("like");
+const likeCount = document.getElementById("likeCount");
+
+let count = false;
+
 function liked(e) {
-  //  isLiked =
+  count = !count;
   likeBtn.classList.toggle("liked");
-  // likeBtn.textContent =  isLiked?  '1' : '0';
+  likeCount.textContent = count ? 1 : 0;
 }
+
+likeBtn.addEventListener("click", liked);
+
+// likeBtn.textContent =  isLiked?  '1' : '0';
+
 // function disliked(e) {
 //   if (isLiked) {
 //     likeBtn.setAttribute("style", "color: rgb(30, 114, 75)");
